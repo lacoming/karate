@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmd.exe /c \"where fvm\")",
+      "Bash(cmd.exe /c \"where flutter\")",
+      "Bash(cmd.exe /c \"where dart\")",
+      "Bash(powershell.exe -Command \"Get-Command fvm -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Source; Get-Command flutter -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Source; Get-Command dart -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Source\")",
+      "Bash(export PATH=\"/d/cody/Flutter/flutter/bin:$PATH\")",
+      "Bash(flutter:*)",
+      "Bash(D:/cody/Flutter/flutter/bin/flutter pub add:*)",
+      "Bash(D:/cody/Flutter/flutter/bin/flutter analyze:*)"
+    ]
+  }
+}
