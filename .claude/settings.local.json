@@ -8,7 +8,9 @@
       "Bash(export PATH=\"/d/cody/Flutter/flutter/bin:$PATH\")",
       "Bash(flutter:*)",
       "Bash(D:/cody/Flutter/flutter/bin/flutter pub add:*)",
-      "Bash(D:/cody/Flutter/flutter/bin/flutter analyze:*)"
+      "Bash(D:/cody/Flutter/flutter/bin/flutter analyze:*)",
+      "Bash(python -m http.server:*)",
+      "Bash(wc:*)"
     ]
   }
 }

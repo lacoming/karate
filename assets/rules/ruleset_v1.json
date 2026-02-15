@@ -1,0 +1,106 @@
+{
+  "multiplier": 2,
+  "levels": {
+    "nl": {
+      "placePoints": {"1": 6, "2": 4, "3": 2},
+      "winPoints": 1,
+      "ipponPoints": 0,
+      "participationPoints": 0,
+      "outsideRegionAddToAll": 0,
+      "participationCondition": "never",
+      "specialType": "none"
+    },
+    "ml": {
+      "placePoints": {"1": 9, "2": 7, "3": 5},
+      "winPoints": 1,
+      "ipponPoints": 1,
+      "participationPoints": 1,
+      "outsideRegionAddToAll": 2,
+      "participationCondition": "onlyOutsideRegion",
+      "specialType": "none"
+    },
+    "sl": {
+      "placePoints": {"1": 12, "2": 10, "3": 8},
+      "winPoints": 1,
+      "ipponPoints": 1,
+      "participationPoints": 1,
+      "outsideRegionAddToAll": 4,
+      "participationCondition": "onlyOutsideRegion",
+      "specialType": "none"
+    },
+    "pchk": {
+      "placePoints": {"1": 15, "2": 13, "3": 11},
+      "winPoints": 1,
+      "ipponPoints": 1,
+      "participationPoints": 1,
+      "outsideRegionAddToAll": 6,
+      "participationCondition": "onlyOutsideRegion",
+      "specialType": "none"
+    },
+    "fo": {
+      "placePoints": {"1": 18, "2": 16, "3": 14},
+      "winPoints": 1,
+      "ipponPoints": 1,
+      "participationPoints": 2,
+      "outsideRegionAddToAll": 8,
+      "participationCondition": "always",
+      "specialType": "none"
+    },
+    "vs": {
+      "placePoints": {"1": 21, "2": 19, "3": 17},
+      "winPoints": 1,
+      "ipponPoints": 1,
+      "participationPoints": 2,
+      "outsideRegionAddToAll": 8,
+      "participationCondition": "always",
+      "specialType": "none"
+    },
+    "ms": {
+      "placePoints": {"1": 24, "2": 22, "3": 20},
+      "winPoints": 1,
+      "ipponPoints": 1,
+      "participationPoints": 2,
+      "outsideRegionAddToAll": 8,
+      "participationCondition": "always",
+      "specialType": "none"
+    },
+    "es": {
+      "placePoints": {"1": 27, "2": 25, "3": 23},
+      "winPoints": 1,
+      "ipponPoints": 1,
+      "participationPoints": 2,
+      "outsideRegionAddToAll": 8,
+      "participationCondition": "always",
+      "specialType": "none"
+    },
+    "chm": {
+      "placePoints": {"1": 30, "2": 28, "3": 26},
+      "winPoints": 1,
+      "ipponPoints": 1,
+      "participationPoints": 2,
+      "outsideRegionAddToAll": 8,
+      "participationCondition": "always",
+      "specialType": "none"
+    },
+    "ds": {
+      "placePoints": {},
+      "winPoints": 0,
+      "ipponPoints": 0,
+      "participationPoints": 4,
+      "outsideRegionAddToAll": 0,
+      "participationCondition": "always",
+      "specialType": "ds"
+    },
+    "fs": {
+      "placePoints": {"1": 12, "2": 10, "3": 8},
+      "winPoints": 0,
+      "ipponPoints": 0,
+      "participationPoints": 0,
+      "outsideRegionAddToAll": 0,
+      "participationCondition": "never",
+      "specialType": "fs",
+      "fsRecordInCategoryPoints": 10,
+      "fsRecordOverallPoints": 20
+    }
+  }
+}
